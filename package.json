@@ -1,0 +1,36 @@
+{
+  "name": "gut-health-rpm",
+  "version": "1.0.0",
+  "description": "A continuous-care engine for chronic gut health: ingests daily patient-reported symptoms, surfaces clinically meaningful trends and flags, computes RPM/CCM billing eligibility, and drafts care-team summaries with generative AI.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "demo": "tsc && node dist/src/demo.js",
+    "start": "tsc && node dist/src/api/server.js",
+    "test": "tsc && node --test dist/tests/*.test.js"
+  },
+  "keywords": [
+    "healthcare",
+    "remote-patient-monitoring",
+    "rpm",
+    "ccm",
+    "gut-health",
+    "ibs",
+    "gastroenterology",
+    "typescript",
+    "fastify",
+    "generative-ai"
+  ],
+  "author": "Luay Younus",
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^4.28.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@types/node": "^20.14.0"
+  }
+}
